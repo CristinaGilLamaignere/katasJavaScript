@@ -1,3 +1,5 @@
+/*Mixed For e includes: Usa un bucle for para recorrer todos los juguetes y elimina los que incluyan la palabra gato. Recuerda que puedes usar la función .includes() para comprobarlo. Puedes usar este array: */
+
 const toys = [
 {id: 5, name: 'Buzz MyYear'}, 
 {id: 11, name: 'Action Woman'}, 
