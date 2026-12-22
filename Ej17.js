@@ -5,3 +5,6 @@ const alien = {
     planet: 'Eden',
     weight: '259kg'
 }
+for (propiedad in alien){
+    console.log (propiedad, alien[propiedad])
+}
